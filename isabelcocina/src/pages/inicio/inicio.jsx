@@ -1,4 +1,4 @@
-import { PrincipioIndex } from '../../componentes/p-index/principio-index/principio-index'
+import { PrincipioIndex } from '../../componentes/principio-index/principio-index'
 import './inicio.css'
 
 export function InicioPage () {

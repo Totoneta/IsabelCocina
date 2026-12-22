@@ -1,22 +1,31 @@
 .navbar {
     position: fixed;
     z-index: 10;
-    left: 0;
+    top: .5rem;
+    left: .5rem;
     display: flex;
     flex-direction: column;
-    transition: all .4s;
+    transition: all .3s;
     text-align: left;
-    height: 100dvh;
-    width: 17rem;
+    height: 5rem;
+    width: 7rem;
     gap: 2rem;
-    padding: 1rem 1rem 0 3.7rem;
-    background-color: #ffffff2d;
-    transform: TranslateX(-3rem);
+    border-radius: 2rem;
+    padding: 1rem;
+    background-color: #ffffff9b;
 }
 
 .navbar:hover {
     background-color: #ffffffa9;
-    transform: TranslateX(0);
+    height: 98dvh;
+    width: 17rem;
+}
+
+.navbar>picture {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .navbar>picture>img {
@@ -30,10 +39,9 @@
     flex-direction: column;
     justify-content: space-between;
     width: 100%;
-    height: 60%;
+    height: 15rem;
     gap: .5rem;
     overflow: hidden;
-    transition: all .5s;
 }
 
 .navbar-item {
@@ -50,7 +58,8 @@
     align-items: center;
     text-decoration: none;
     letter-spacing: 2px;
-    font-size: 1.5rem;
+    gap: 1rem;
+    font-size: 1rem;
     border-radius: 10px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -59,19 +68,4 @@
 .navbar-item>a:hover {
     color: #5f0000;
     text-decoration: underline;
-}
-
-
-/* Queryes */
-@media screen and (min-width: 150px) and (max-width: 1350px) {
-    .navbar {
-        height: 5rem;
-        width: 10rem;
-    }
-
-    .navbar:hover {
-        height: 100dvh;
-        width: 17rem;
-    }
-
 }

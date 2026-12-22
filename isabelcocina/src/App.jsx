@@ -4,7 +4,7 @@ import { MenusPage } from './pages/menus/menus'
 import { SucursalesPage } from './pages/sucursales/sucursales'
 import { ContactoPage } from './pages/contacto/contacto'
 import { Route, Routes, BrowserRouter } from 'react-router-dom'
-import { Navbar } from './componentes/Navbar/navbar';
+import { Navbar } from './componentes/navbar/navbar';
 
 function App() {
   return (
